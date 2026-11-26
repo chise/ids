@@ -1,3 +1,8 @@
+2026-11-25  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* IDS-UCS-Ext-B-5.txt (U-000281CB): Use "𦟝" instead of
+	"⿱⿱𠂹一月".
+
 2026-11-16  MORIOKA Tomohiko  <tomo.git@chise.org>
 
 	* IDS-UCS-Ext-B-1.txt (U-00021CCF): Use "𡱜" instead of "⿸尸兆".
